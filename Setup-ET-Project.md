@@ -37,16 +37,8 @@ SSH is typically used to log into a remote machine and execute commands, but it 
 
 More: https://www.ssh.com/ssh/protocol/
 
+**Jira**
 
-# Permission Request from ET
-* Jira
-* Slack
-* GitHub
-* Server Access
+JIRA is a project management tool used for issues and bugs tracking system. It is widely used as an issue-tracking tool for all types of testing. This tutorial introduces the readers to the fundamental features, usage, and advantages of JIRA. This tutorial will guide the users on how to utilize this tool to track and report bugs in different applications.
 
-# Project Setup
-* Add Local SSH Key to GitHub
-* Clone & install Docker Project(https://github.com/enchanting/laradock-2)
-* Clone TM Auth(https://github.com/enchanting/tm-auth)
-* Clone MDM (https://github.com/enchanting/mdm)
- 
+More: https://www.atlassian.com/software/jira
