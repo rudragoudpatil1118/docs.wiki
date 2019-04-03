@@ -2,7 +2,7 @@
    
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Git is easy to learn and has a tiny footprint with lightning fast performance.
 
-More : https://medium.freecodecamp.org/what-is-git-and-how-to-use-it-c341b049ae61
+More : https://github.com/ , https://medium.freecodecamp.org/what-is-git-and-how-to-use-it-c341b049ae61
 
 **Slack**
 
